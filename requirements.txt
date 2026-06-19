@@ -1,0 +1,20 @@
+# Core preprocessing dependencies (versions are minimums known to work here).
+pandas>=2.0
+pyarrow>=14.0
+numpy>=1.24
+PyYAML>=6.0
+beautifulsoup4>=4.12        # HTML-entity / markup fallbacks
+langdetect>=1.0.9           # language detection (deterministic seed)
+spacy>=3.7                  # lemmatization for topic + lexical tracks
+tqdm>=4.66
+tabulate>=0.9               # DataFrame.to_markdown in the report
+
+# Optional: near-duplicate detection (Layer C). Pipeline runs without it
+# (near-dedup is disabled by default and reported as skipped).
+datasketch>=1.6
+
+# Test / dev
+pytest>=7.0
+
+# spaCy English model (install separately, not pip-resolvable by name here):
+#   python -m spacy download en_core_web_sm
